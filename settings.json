@@ -10,6 +10,36 @@
 			"closed": false
 		},
 		{
+			"name": "Cafetería de Madrugada",
+			"description": "Café, pan caliente y postres. Tengo sueño, necesito cafeína, quiero desayunar o merendar algo dulce.",
+			"closed": false
+		},
+		{
+			"name": "Taller de Robots",
+			"description": "Soldadores, sensores y placas Arduino. Vengo a armar un robot, se me quemó un circuito, quiero aprender electrónica.",
+			"closed": false
+		},
+		{
+			"name": "Estudio de Podcast",
+			"description": "Micrófonos y cabina insonorizada. Voy a grabar un episodio, tengo una entrevista, quiero editar audio.",
+			"closed": false
+		},
+		{
+			"name": "Sala de Videojuegos",
+			"description": "Consolas, arcade y torneos. Quiero jugar, vengo al torneo de peleas, voy a echarme unas partidas con mis amigos.",
+			"closed": false
+		},
+		{
+			"name": "Jardín de Gatos",
+			"description": "Gatos adoptables y plantas. Quiero acariciar un gato, vengo a adoptar una mascota, necesito relajarme.",
+			"closed": false
+		},
+		{
+			"name": "Observatorio",
+			"description": "Telescopios y mapas del cielo. Quiero ver las estrellas, la luna o los planetas, vengo a la noche de astronomía.",
+			"closed": true
+		},
+		{
 			"name": "Terraza",
 			"description": "Al aire libre, arriba de todo. Quiero tomar aire, ver la ciudad, subir al último piso.",
 			"closed": false
